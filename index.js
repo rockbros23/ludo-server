@@ -1,5 +1,5 @@
 /**
- * Ludo Royale — Production Game Server
+ * Ludomaya — Production Game Server
  * Express + Socket.IO + MongoDB
  */
 
@@ -94,7 +94,7 @@ async function startServer() {
   server.listen(PORT, '0.0.0.0', () => {
     console.log('');
     console.log('╔══════════════════════════════════════════╗');
-    console.log('║     🎮 LUDO ROYALE SERVER ONLINE 🎮      ║');
+    console.log('║     🎮 LUDOMAYA SERVER ONLINE 🎮         ║');
     console.log('╠══════════════════════════════════════════╣');
     console.log(`║  Port:    ${PORT}                            ║`);
     console.log(`║  Mode:    ${process.env.NODE_ENV || 'development'}                  ║`);

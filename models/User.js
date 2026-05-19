@@ -12,18 +12,24 @@ const userSchema = new mongoose.Schema({
   },
   email: {
     type: String,
-    required: true,
+    required: false,
     unique: true,
+    sparse: true,
     lowercase: true,
     trim: true,
+    default: null,
   },
   phone: {
     type: String,
+    unique: true,
+    sparse: true,
+    trim: true,
     default: null,
   },
   passwordHash: {
     type: String,
-    required: true,
+    required: false, // Optional for phone/OTP login
+    default: null,
   },
   avatar: {
     seed: { type: String, default: 'Felix' },
